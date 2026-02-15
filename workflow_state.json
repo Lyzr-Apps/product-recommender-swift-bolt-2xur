@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "product_recommendation_agent": {
+      "agent_id": "69919c33caa3b7ad40e71572",
+      "name": "Product Recommendation Agent",
+      "agent_type": "json",
+      "has_knowledge_base": true,
+      "rag_id": "69919c21869797813b092356",
+      "rag_name": "productcatalogwyf4",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "file_output": false,
+      "image_output": false,
+      "voice_output": false
+    }
+  },
+  "knowledge_bases": {
+    "product_catalog": {
+      "rag_id": "69919c21869797813b092356",
+      "rag_name": "productcatalogwyf4",
+      "description": "Product catalog knowledge base containing all product information, specifications, pricing, and details for the recommendation agent to search and retrieve relevant products."
+    }
+  },
+  "schedules": {}
+}

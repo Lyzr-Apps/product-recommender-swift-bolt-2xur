@@ -1,0 +1,56 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Customer Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "recommendation_agent",
+        "type": "Agent",
+        "label": "Product Recommendation Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69919c33caa3b7ad40e71572",
+        "agent_name": "Product Recommendation Agent",
+        "has_knowledge_base": true,
+        "rag_id": "69919c21869797813b092356",
+        "rag_name": "productcatalogwyf4"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Recommendations",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "recommendation_agent"
+      },
+      {
+        "source": "recommendation_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "69919c33caa3b7ad40e71572",
+      "name": "Product Recommendation Agent",
+      "description": "Engages customers in natural conversation to understand their needs, searches the product catalog knowledge base, and provides personalized product and service recommendations with detailed explanations",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "69919c21869797813b092356",
+      "rag_name": "productcatalogwyf4",
+      "file_output": false,
+      "image_output_config": null,
+      "voice_config": null
+    }
+  ]
+}

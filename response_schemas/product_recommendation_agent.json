@@ -1,0 +1,19 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "69919c33caa3b7ad40e71572",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69919c21869797813b092356",
+  "schema": {
+    "message": "string - The conversational response message to the customer",
+    "recommendations": "array - List of product recommendations",
+    "recommendations[].product_name": "string - Name of the recommended product",
+    "recommendations[].price": "string - Price of the product",
+    "recommendations[].key_feature": "string - Main feature or selling point",
+    "recommendations[].description": "string - Brief description of why this product is recommended",
+    "recommendations[].details": "string - Additional details about the product",
+    "is_greeting": "boolean - Whether this is a greeting/initial message"
+  }
+}
